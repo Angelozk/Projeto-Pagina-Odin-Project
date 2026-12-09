@@ -1,0 +1,228 @@
+body {
+    margin: 0;
+    font-family: "Roboto", Arial, sans-serif;
+}
+
+.plano-de-fundo {
+    background-image: linear-gradient(rgba(31, 41, 55, 0.4), rgba(31, 41, 55, 0.4)),
+    url(images/Fundo.jpg);
+    background-size: cover;
+    background-position: center 32%;
+}
+
+.cabecalho {
+    color: #F5EBE6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container {
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.cabecalho .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topo .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+
+.texto-cabecalho {
+    font-size: 24px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3)
+}
+
+.paragrafo-topo {
+    font-size: 18px;
+    color: #F5EBE6;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3)
+}
+
+a{
+    text-decoration: none;
+    color: #F5EBE6;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3)
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    gap: 15px;
+}
+
+.topo {
+    color: #F9FAF8;
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 60px;
+    padding: 80px 0 64px;
+}
+
+.conteudo-topo {
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+.texto-principal {
+    font-size: 48px;
+    font-weight: 900;
+    color: #F5EBE6;
+    margin: 0;
+    padding: 0;
+}
+
+.imagem-topo {
+    display: flex;
+    width: 1000px;
+    height: 245px;
+    border-radius: 15px;
+    object-fit: cover;
+    object-position: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.50);
+}
+
+button {
+    height: 37px;
+    width: 95px;
+    color: rgb(255, 255, 255);
+    background-color: #F26E6D;
+    border: #E76F51;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.centro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0 60px;
+    background-color: #FAF5F0;
+}
+
+.container.centro {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 55px;
+    border-radius: 25px;
+}
+
+#texto-centro {
+    font-size: 36px;
+    color: #42305c;
+    font-weight: 900;
+}
+
+.info {
+    flex: 1;
+    max-width: 190px;
+    min-width: 0;
+    color: #42305c;
+}
+
+.img-centro{
+    display: block;
+    width: 100%;
+    height: 180px;
+    box-sizing: border-box;
+    object-fit: cover;
+    border: 2px solid #E88D82;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.20);
+}
+
+.texto-centro {
+    padding-top: 10px;
+}
+
+.abaixo-centro {
+    display: flex;
+    background-color: #EFE9F4;
+    flex-flow: column nowrap;
+    align-items: center;
+    justify-content: center;
+    padding: 70px 0 70px;
+}
+
+.citacao {
+    font-size: 36px;
+    font-style: italic;
+    color: #42305c;
+    font-weight: 300;
+    max-width: 780px;
+    width: 100%;
+}
+
+.autor-citacao {
+    color: #42305c;
+    font-weight: 900;
+    font-size: 20px;
+    max-width: 780px;
+    width: 100%;
+    text-align: right;
+    margin-top: -55px;
+}
+
+.barra-final {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 0 60px;
+    background-color: #FFFFFF;
+}
+
+.container-barra-final {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #382a55;
+    border-radius: 8px;
+    max-width: 1000px;
+    width: 100%;
+    padding: 35px;
+    color: rgb(255, 255, 255);
+}
+
+.paragrafo-barra-final {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.segundo-paragrafo-final {
+    margin: 0;
+}
+
+.texto-barra-final {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2px;
+}
+
+#botao-barra-final {
+    border: 2px solid white;
+}
+
+.rodape {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #4A2B36;
+    color: white;
+    padding: 25px 0 25px;
+}
